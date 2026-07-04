@@ -1,0 +1,18 @@
+{
+  "candidateId": "57a37835-8345-49c5-bb1c-ca5912e4079f",
+  "projectId": "9842740d-abc5-4ac8-b331-29993fa691cb",
+  "runId": "7f04f14d-6fb7-473f-8994-fa51828d3a70",
+  "conversationId": "f5fa7321-4cd8-45a8-bd71-fe64137d1d6c",
+  "provenance": {
+    "summary": "Detected from https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design/SKILL.md after a successful run.",
+    "detectedAt": 1783156503497
+  },
+  "sourceRefs": [
+    {
+      "kind": "url",
+      "value": "https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design/SKILL.md",
+      "label": "https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design/SKILL.md",
+      "reason": "Referenced repository or plugin-like URL."
+    }
+  ]
+}
